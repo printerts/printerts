@@ -1,4 +1,4 @@
-baseurl = "https://printerts.github.io"
+baseurl = "https://printerts.github.io/printerts"
 title = "printerts"
 theme = "hugo-coder"
 languagecode = "en"
